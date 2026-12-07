@@ -275,22 +275,10 @@ export const TEAM = [
     linkedin: "https://www.linkedin.com/in/harshad-bahirat-747a90149/",
   },
   {
-    name: "Priyanka Jagtap",
-    role: "Accounts & Tax Executive",
-    image: "/images/team/priyanka-jagtap.jpeg",
-    linkedin: "",
-  },
-  {
     name: "Manish Singh",
     role: "Data Management Executive",
     image: "/images/team/manish-singh.jpeg",
     linkedin: "https://www.linkedin.com/in/manish-kumar-singh-ba56911b1/",
-  },
-  {
-    name: "Prajval Shinde",
-    role: "CMA Intern",
-    image: "/images/team/prajval-shinde.jpeg",
-    linkedin: "https://www.linkedin.com/in/prajval-shinde-63774b378/",
   },
   {
     name: "Vibhavari Kachare",
@@ -298,9 +286,27 @@ export const TEAM = [
     image: "/images/team/vibhavari-kachare.jpeg",
     linkedin: "https://www.linkedin.com/in/vibhavari-kachare-47bb9b385/",
   },
+  {
+    name: "Adnaan Ali",
+    role: "CMA Intern",
+    image: "/images/team/adnaan-ali.jpeg",
+    linkedin: "https://www.linkedin.com/in/adnaan-ali-234b81260",
+  },
 ];
 
 export const ALUMNI = [
+  {
+    name: "Priyanka Jagtap",
+    role: "Accounts & Tax Executive",
+    image: "/images/alumni/priyanka-jagtap.jpeg",
+    linkedin: "https://www.linkedin.com/in/priyanka-jagtap-2a3b02424",
+  },
+  {
+    name: "Prajval Shinde",
+    role: "CMA Intern",
+    image: "/images/alumni/prajval-shinde.jpeg",
+    linkedin: "https://www.linkedin.com/in/prajval-shinde-63774b378/",
+  },
   {
     name: "Kartikey Hodage",
     role: "Assistant Manager",
